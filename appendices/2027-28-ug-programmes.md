@@ -269,6 +269,7 @@ icon: graduation-cap
 * 6200 计算与数据科学（港沪科技菁英）Computing and Data Science (Delta+), CDS(Delta+)
   * 工学学士（计算机科学）Bachelor of Engineering in Computer Science, BEng(CompSc)
   * 工学学士（人工智能及数据科学）Bachelor of Engineering in Artificial Intelligence and Data Science BEng(AI\&DataSc)
+* 6224 文理学士（应用人工智能）Bachelor of Arts and Sciences in Applied Artificial Intelligence, BASc(AppliedAI)
 * 6248 文理学士（金融科技）Bachelor of Arts and Sciences in Financial Technology, BASc(FinTech)
 * 6729 理学士（精算学）Bachelor of Science in Actuarial Science, BSc(ActuarSc)
 * 6779 统计决策科学 Statistical Decision Sciences, SDS
@@ -279,7 +280,6 @@ icon: graduation-cap
 * 6999 计算与数据科学 Computing and Data Science, CDS
   * 工学学士（计算机科学）Bachelor of Engineering in Computer Science, BEng(CompSc)
   * 工学学士（人工智能及数据科学）Bachelor of Engineering in Artificial Intelligence and Data Science, BEng(AI\&DataSc)
-  * 文理学士（应用人工智能）Bachelor of Arts and Sciences in Applied Artificial Intelligence, BASc(AppliedAI)
 
 {% hint style="info" %}
 注：跨学科学院，同时属于工程学院和理学院；由原工程学院的计算机科学系和原理学院的统计及精算学系组成。其 “行政学院”（Administering Faculty）为工程学院。
@@ -319,4 +319,4 @@ BEng(CompSc)、BASc(FinTech) 由工程学院、计算机科学系（Department o
 * [本科课程 | Admissions Office, the Registry](https://admissions.hku.hk/zh-hans/programmes/undergraduate-programmes)
 * [香港大學 - 可選報的課程 - 「大學聯招辦法」](https://www.jupas.edu.hk/tc/programme/hku/)（仅英文）
 
-最后更新于 2026 年 10 月 12 日。
+最后更新于 2026 年 10 月 24 日。

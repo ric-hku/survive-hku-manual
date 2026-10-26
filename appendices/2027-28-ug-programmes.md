@@ -46,6 +46,21 @@ icon: graduation-cap
 * 6078 文学士及法学士 Bachelor of Arts and Bachelor of Laws, BA\&LLB \[5年]
 * 6080 文学士及教育学士（语文教育）– 中文教育 Bachelor of Arts and Bachelor of Education in Language Education - Chinese, BA\&BEd(LangEd)-Chin \[5年]
 * 6133 文学士精英课程 Bachelor of Arts Elite Programme BA(Elite)
+  * 艺术史 Art History
+  * 中国历史文化 Chinese History and Culture
+  * 中国语言文学 Chinese Language and Literature
+  * 比较文学 Comparative Literature
+  * 英文研究 English Studies
+  * 性别研究 Gender Studies
+  * 语言学 General Linguistics
+  * 全球及区域研究 Global and Area Studies
+  * 历史 History
+  * 香港研究 Hong Kong Studies
+  * 日本研究 Japanese Studies
+  * 韩国研究 Korean Studies
+  * 音乐 Music
+  * 哲学 Philosophy
+  * 翻译 Translation
 * 6286 文学士（人文及数码科技）Bachelor of Arts in Humanities and Digital Technologies, BA(HDT)
 * 6298 文学士及工学学士（人工智能及数据科学）Bachelor of Arts and Bachelor of Engineering in Artificial Intelligence and Data Science, BA\&BEng(AI\&DataSc) \[5年]
 * N/A 香港大学－巴黎政治大学联合双学位课程 HKU-Sciences Po Dual Degree Programme \[巴黎2年 + 香港2年], BA or BA(HDT)
@@ -250,6 +265,7 @@ icon: graduation-cap
   * 社会学 Sociology
   * 城市管治学 Urban Governance
 * 6731 社会工作学士 Bachelor of Social Work, BSW
+* 6743 社会科学学士（精英课程）Bachelor of Social Sciences Elite Programme, BSocSc(Elite)
 * 6810 社会科学学士（政治学与法学）及法学士 Bachelor of Social Sciences (Government and Laws) and Bachelor of Laws, BSocSc(Govt\&Laws)\&LLB \[5年]
 * 6822 新闻媒体及人工智能学士 Bachelor of Journalism, Media and Artificial Intelligence, BJMAI
 * N/A 香港大学－巴黎政治大学联合双学位课程 HKU-Sciences Po Dual Degree Programme \[巴黎2年 + 香港2年]
@@ -319,4 +335,4 @@ BEng(CompSc)、BASc(FinTech) 由工程学院、计算机科学系（Department o
 * [本科课程 | Admissions Office, the Registry](https://admissions.hku.hk/zh-hans/programmes/undergraduate-programmes)
 * [香港大學 - 可選報的課程 - 「大學聯招辦法」](https://www.jupas.edu.hk/tc/programme/hku/)（仅英文）
 
-最后更新于 2026 年 10 月 24 日。
+最后更新于 2026 年 10 月 26 日。

@@ -16,8 +16,8 @@ icon: signs-post
 ### 6 月末 – 7 月
 
 * 在系统中**接受 Offer**，并缴纳**留位费（Admission Deposit）**；
-  * 高考生（含港澳台联考）：[2026 年香港大学内地本科生入学计划 回复录取通知书指引](https://admissions.hku.hk/sites/default/files/2024-06/Procedures.pdf)
-  * 国际生：[How to Respond to Your HKU Offer of Admission](https://0ea19992-1e51-4ec5-bcea-01a7628a8588.filesusr.com/ugd/83c572_1ffe3bdc5cbd484485f999e21c504163.pdf)
+  * 内地高考（含港澳台联考）：[2026 年香港大学内地本科生入学计划 回复录取通知书指引](https://admissions.hku.hk/sites/default/files/2024-06/Procedures.pdf)
+  * 国际资历：[How to Respond to Your HKU Offer of Admission](https://0ea19992-1e51-4ec5-bcea-01a7628a8588.filesusr.com/ugd/83c572_1ffe3bdc5cbd484485f999e21c504163.pdf)
 * 申请[**签证（入境许可）**](visa/)；
   * 由于申请程序用时可能较长，建议**尽早**开始申请。
 * **（非本地生）**[**选择、申请宿舍**](residence/)**。**
@@ -42,15 +42,15 @@ icon: signs-post
 {% step %}
 ### 8 月下旬
 
-* **正式选课**；
+* [**正式选课**](course-selection/)；
 * 参加[**迎新营（Orientation Camp，O Camp）等迎新活动**](freshmen-activities/)。
 {% endstep %}
 
 {% step %}
 ### 8 月末 – 9 月初
 
-* 领取**学生证**；
-* 办理八达通、电话卡、银行卡等。
+* 领取[**学生证**](student-card.md)；
+* 办理八达通、[电话卡](preparation/sim-card.md)、[银行卡](preparation/credit-card.md)等。
 {% endstep %}
 
 {% step %}
@@ -63,7 +63,7 @@ icon: signs-post
 {% step %}
 ### 9 月中下旬
 
-* 缴纳**学费、住宿费**。
+* [缴纳**学费、住宿费**](campus-life/payment-instructions.md)。
 {% endstep %}
 {% endstepper %}
 
@@ -79,6 +79,6 @@ icon: signs-post
 
 本文由原新生群文件《1.4拿到正式offer后要做什么》《1.5入学重要事项办理时间表》编写而成。
 
-最后更新于 2026 年 8 月 1 日。
+最后更新于 2026 年 10 月 29 日。
 
 本文在知识共享 署名—非商业性使用—禁止演绎 4.0 协议（[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans)）下提供。

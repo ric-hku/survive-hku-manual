@@ -354,8 +354,6 @@ description: 如何优雅地交学费 / 住宿费～
 
 一般来说，非本地学生的学费是以入学年度的为准；本地学生的则以当下年度的为准。也就是说：如果将来学费发生变化，**非本地学生的学费保持与入学年度的一样**；**本地学生的则随之变化**。
 
-
-
 {% hint style="info" %}
 有关**本地学生**的定义，请参阅 [本地及非本地学生的定义](../../appendices/local-definition.md)。
 {% endhint %}
@@ -365,17 +363,26 @@ description: 如何优雅地交学费 / 住宿费～
 * **留位费**，在**接受录取时**缴纳；
 * **第一部分**（1st Instalment），在**第一学期**缴纳：
   * 第一学期学费（Composition Fee），减去缴付留位费（Admission Deposit）时预付的部分学费（Advance Payment）：
-    * 本地学生：HKD 23,500 减去预付的学费
-    * 非本地学生（非 STEM）：HKD 112,000 减去预付的学费
-    * 非本地学生（STEM）：HKD 124,500 减去预付的学费
+    * 本地学生：HKD 23,500 减去预付学费
+    * 非本地学生（非 STEM）：HKD 112,000 减去预付学费
+    * 非本地学生（STEM）：HKD 124,500 减去预付学费
   * 学生活动费（Student Activity Fee）：HKD 100
   * 保证金（Caution Money）：HKD 350
-  * 录取行政费（Admin Fee for Admission）：HKD 3,000（缴付留位费时或已支付）
 * **第二部分**（2nd Instalment），在**第二学期**缴纳：
   * 第二学期学费（Composition Fee）：
     * 本地学生：HKD 23,500
     * 非本地学生（非 STEM）：HKD 112,000
     * 非本地学生（STEM）：HKD 124,500
+
+关于留位费与预付学费：
+
+* 内地本科生入学计划（高考、港澳台联考）：HKD 15,000，其中：
+  * 预付学费（Advance Payment）：HKD 12,000
+  * 行政费用（Admin Fee for Admission）：HKD 3,000
+* 大学联招办法（JUPAS）：HKD 5,000
+* 国际资历：
+  * 本地学生：HKD 5,000
+  * 非本地学生：HKD 20,000
 
 {% hint style="warning" %}
 如果发现 HKU Portal 里的需缴纳金额、这里所列的金额、学校电邮所发 Invoice 中的金额**有所出入**，建议**以 HKU Portal 里的为准**。

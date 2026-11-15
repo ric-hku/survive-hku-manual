@@ -101,3 +101,4 @@
 * [恶劣天气时的特别安排](appendices/bad-weather.md)
 * [香港大学校歌《港大礼赞》](appendices/university-anthem.md)
 * [关于勘误](appendices/report-a-problem.md)
+* [RIC公众号关键词列表](appendices/ric-gong-zhong-hao-guan-jian-ci-lie-biao.md)

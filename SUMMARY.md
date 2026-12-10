@@ -57,7 +57,7 @@
   * [GPA 与荣誉学位等级](freshman-guide/course-selection/gpa-and-honours.md)
 * [来港准备 & 来港生活](freshman-guide/preparation/README.md)
   * [新生来港物品清单](freshman-guide/preparation/packing-list.md)
-  * [交通指南](freshman-guide/preparation/transportation.md)
+  * [来港交通指南](freshman-guide/preparation/transportation.md)
   * [银行卡、信用卡指南](freshman-guide/preparation/credit-card.md)
   * [电话卡指南](freshman-guide/preparation/sim-card.md)
   * [出入境检查指南](freshman-guide/preparation/immigration.md)

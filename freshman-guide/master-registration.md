@@ -170,7 +170,7 @@ HKU Portal：[http://hkuportal.hku.hk/login.html](http://hkuportal.hku.hk/login.
 （其他称谓：Dr. 博士 ；Hon. 阁下；Ir. 注册工程师；Lady 女勋爵 ；Lord 勋爵；Prof. 教授；Rev. 牧师；Sir 爵士；Ven. 尊者；等）
 {% endhint %}
 
-3. **CC Codes and Chinese Name** 中文姓名电码
+3. **CC Codes and Chinese Name** 中文姓名电码及中文姓名
    * 如果没有香港身份证，此项留空即可。
    * 如果有香港身份证，此项填写上面的中文姓名电码（见下图）。输入之后，点击 Display Chinese Name，确认实际汉字。
 

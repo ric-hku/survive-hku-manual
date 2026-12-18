@@ -31,11 +31,11 @@ icon: pen-to-square
   * 电子邮箱地址 Email Address：格式 u3xxxxxx @ connect.hku.hk
 
 {% hint style="info" %}
-Curriculum 处标的 (4) **不表示学生的修业时长（Programme/Course Duration）是四年**，而是表示 “学制”。
+Curriculum 处标注的 (4) **不表示学生的修业时长（Programme/Course Duration）是四年**，而是表示 **“学制”（3- / 4-Year Curriculum）**。
 
-2012 - 13 学年开始，香港的大学本科教育由传承自英国的三年制（3-Year Curriculum）改制成与世界其他地区一致的四年制（4-Year Curriculum）。为了区分不同学制的课程和项目，引入了这个标识：(3) 表示学生就读的项目是三年制；(4) 表示四年制。
+2012 - 13 学年开始，香港的大学本科教育由传承自英国的三年制（3-Year Curriculum）改制成与世界大多数地区一致的四年制（4-Year Curriculum）。为了区分不同学制的课程和项目，引入了这个标识：(3) 表示学生就读的项目是三年制；(4) 表示四年制。
 
-（此处的 “学制” 不代表实际修业时长。例如：MBBS 在三年制下需读 5 年，而四年制下为 6 年。）
+（此处的 “学制” 不代表实际修业时长。例如：MBBS 在三年制下需修读 5 年，而四年制下为 6 年。）
 
 因此，现在所有本科生项目此处一般都是 (4)。
 
@@ -44,8 +44,8 @@ Curriculum 处标的 (4) **不表示学生的修业时长（Programme/Course Dur
 
 ## 二、名词解释
 
-* **University Number**（University No.）**/Student ID**：**学生编号**。是之后学生证（Student Registration Card）上的编号。
-* **HKU Portal UID**：HKU Portal、学生资讯系统（SIS，Student Information System）、图书馆系统等学校各种电脑系统里的**用户 ID**。
+* **University Number**（University No.）**/ Student ID**：**学生编号**。是学生证（Student Registration Card）上的编号。
+* **HKU Portal UID**：HKU Portal、学生资讯系统（SIS，Student Information System）、图书馆系统等学校各种电脑系统里的 **用户 ID**。
   * 默认为 u3xxxxxx（数字部分即 University Number 的第 3 - 9 位）。
 
 {% hint style="warning" %}
@@ -55,7 +55,7 @@ Curriculum 处标的 (4) **不表示学生的修业时长（Programme/Course Dur
 {% hint style="info" %}
 学校官方及非官方的部分表格在收集个人信息时，可能会用 UID 指代 University Number。这时，填 303xxxxxxx 这个学生编号。
 
-一般来说，如果不是在登录电脑系统，而是在**填写表格**等，则 **UID 很可能是指代 University Number**。
+一般来说，如果不是在登录电脑系统，而是在 **填写表格** 等，则 **UID 很可能是指代 University Number**。
 {% endhint %}
 
 * **HKU Portal**：**内联网**。内有课程记录、学术记录、财政服务、网上申请等服务。学校相关的很多操作与申请可以在这里完成。
@@ -74,11 +74,11 @@ Curriculum 处标的 (4) **不表示学生的修业时长（Programme/Course Dur
 {% endhint %}
 
 {% hint style="warning" %}
-2026 - 27 学年及以后入学的新生的 UID@connect.hku.hk 电子邮箱地址**仅在就读期间有效**。
+2026 - 27 学年及以后入学的新生的 UID@connect.hku.hk 电子邮箱地址 **仅在就读期间有效**。
 
 如果在未完成学业的情况下离开学校，将无法再访问 UID@connect.hku.hk 邮箱账户。
 
-毕业后，发送到 UID@connect.hku.hk 邮箱的邮件将在一年内自动转发至 UID@graduate.hku.hk 邮箱；**毕业生有权长期使用该 UID@graduate.hku.hk 邮箱**。
+毕业后，发送到 UID@connect.hku.hk 邮箱的邮件将在 **一年内** 自动转发至 UID@graduate.hku.hk 邮箱；**毕业生有权长期使用该 UID@graduate.hku.hk 邮箱**。
 {% endhint %}
 
 * **Email Alias**：上述邮箱的**别名**（第二个地址），也可以用来收发邮件。
@@ -99,7 +99,7 @@ Curriculum 处标的 (4) **不表示学生的修业时长（Programme/Course Dur
 ## 三、Master Registration 步骤
 
 {% hint style="info" %}
-建议**使用电脑**填写注册表格。
+建议 **使用电脑** 填写注册表格。
 {% endhint %}
 
 ### 1. 登录 HKU Portal
@@ -150,18 +150,14 @@ HKU Portal：[http://hkuportal.hku.hk/login.html](http://hkuportal.hku.hk/login.
    * **Surname** 姓、**Other Name** 名：必须与往来港澳通行证（或护照、香港身份证等官方文件）上的相同。
 
 {% hint style="warning" %}
-内地居民的姓名在官方文件的英文写法中**一般没有空格**，且没有隔音符号（'）。
-
-因此，在输入时，**不要在两个字的拼音间空格**。例如：
+内地居民的人名在往来港澳通行证等文件中的汉语拼音拼写，一般有如下规则：姓、名内部不使用空格分开；复姓连写；隔音符号（'）省略；字母 Ü / ü 用 YU / yu 代替。例如：
 
 * 王建国 WANG, Jianguo
 * 上官晓月 SHANGGUAN, Xiaoyue
 * 吴兴恩 WU, Xingen
+* 吕和平 LYU, Heping
 
-但是，如果不是内地居民，则需要以官方文件上的英文写法为准。可能的情况如：
-
-* （港）陳大文 CHAN, Tai Man（或 CHAN, Tai Man Joseph 等）
-* （台）張志明 CHANG, Chih-ming
+港、澳、台居民，海外华侨及外籍华人、华裔的英文姓名拼写，以香港身份证、护照等文件中的为准。
 {% endhint %}
 
 {% hint style="info" %}
@@ -210,7 +206,7 @@ HKU Portal：[http://hkuportal.hku.hk/login.html](http://hkuportal.hku.hk/login.
     * 如有相关需求，请尽早联系 CEDARS。详情请参考官网：[SEN Support](https://www.cedars.hku.hk/ssi/inclusion/sen-support)。
 
 {% hint style="warning" %}
-对于**在入学年度的 9 月 1 日仍未满 18 岁**的学生（即**未成年学生**），这里会多出以下部分：
+对于 **在入学年度的 9 月 1 日仍未满 18 岁** 的学生（即 **未成年学生**），这里会多出以下部分：
 
 **Parent / Guardian Information** 家长/监护人信息：
 
@@ -238,23 +234,23 @@ HKU Portal：[http://hkuportal.hku.hk/login.html](http://hkuportal.hku.hk/login.
    * 如暂无且本项不能留空，可以先任意填写；获得香港地址后，需要再在系统中补上。
 2. **Home Address (in English)** 家庭住址（英文）：填写家庭住址。
    * 有关英文地址的填写，可参考：[内地地址 | 内地、香港地址格式参考](https://ric-hku.gitbook.io/survive-hku-manual/appendices/address-format#yi-nei-di-di-zhi)。
-   * 需写明所在国家 / 地区（P. R. China）。
-   * 这一地址在第二年申请宿舍续住时会用于计算距离，所以**需填写真实地址**。
+   * 需写明所在国家 / 地区。
+   * 这一地址在第二年申请宿舍续住时会用于计算距离，所以 **需填写真实地址**。
    * 每行限制 40 个字符。
 3. **Address in Chinese** 家庭住址（中文）：内地同学填写中文的家庭住址。
 
 {% hint style="info" %}
-Address 1 - Address 3 这三行用来填写**一个地址**，而非一行填写一个。
+Address 1 至 Address 3 这三行用来填写 **一个地址**，而非一行填写一个。
 
 如无必要，**不需要把三行全部写满**。
 {% endhint %}
 
-4. **Contact Phone Number** 联系电话：如果不是香港电话号码，需加上区号（+86 或 0086）。
+4. **Contact Phone Number** 联系电话：如果不是香港电话号码，需加上区号（如 +86）。
 5. **Hong Kong Mobile Phone Number** 香港手机号码
    * 如暂无，可先留空；获得后在系统中补上。
    * 不需要输入括号、短划线等特殊符号，格式如 12340000 即可。
    * 学校可能在缴费等重要事项告知时，同时向这个号码发送短信。
-6. **Home Phone Number** 家庭电话：如果不是香港电话号码，需加上区号（+86 或 0086）。
+6. **Home Phone Number** 家庭电话：如果不是香港电话号码，需加上区号（如 +86）。
 
 #### 第 4 页
 
@@ -337,6 +333,6 @@ Address 1 - Address 3 这三行用来填写**一个地址**，而非一行填写
 
 本文基于原新生群文件《5.2 Master Registration指南》编写而成。
 
-最后更新于 2026 年 9 月 3 日。
+最后更新于 2026 年 12 月 18 日。
 
 本文在知识共享 署名—非商业性使用—禁止演绎 4.0 协议（[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans)）下提供。

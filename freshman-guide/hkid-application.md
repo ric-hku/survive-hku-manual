@@ -178,7 +178,7 @@ icon: id-card
 * **申报的国籍**：中国。
 * **职业**：全日制学生。
 * **香港住址／通讯地址（只适用於没有香港住址的申请人）**：具体填写方式见下。
-* **联络电话号码**：本项不能填写空格、横线（-）等特殊符号，且不能长于 15 字符。如有需要，可以在前面加上区号 86 或 0086。
+* **联络电话号码**：本项不能填写空格、横线（-）等特殊符号，且不能长于 15 字符。如有需要，可以在前面加上区号（如 86 或 0086 等）。
 
 <figure><img src="../.gitbook/assets/767148618f8aacb3d290bb3842c28897.png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -322,6 +322,14 @@ icon: id-card
 
 此外，也可以授权代表领证。详情请见：[登记或补领香港身份证 | 入境事务处](https://www.immd.gov.hk/hks/services/hkid/reg_replace.html#above_18\&lastTab)。
 
+{% hint style="info" %}
+在 **取得香港居民身份证 后**，需在 SIS 更新香港身份证号码（HKID Card No.）、中文姓名及电码（Full Name in Chinese - Chinese Character & CC Code）。
+
+这一信息会出现在成绩单等文件上。
+
+更新方法详见：[Q1. 我想修改这里填写的资料。怎么办？- Master Registration 指南 | HKU 生存手册](https://ric-hku.gitbook.io/survive-hku-manual/freshman-guide/master-registration#q1.-wo-xiang-xiu-gai-zhe-li-tian-xie-de-zi-liao-zen-me-ban)
+{% endhint %}
+
 ## 五、未成年人换证
 
 未成年时已获得儿童身份证的同学，须在 **18 岁生日后的 30 天内** 登记领取 **成人身份证**。如果当时身在香港以外地方，则须在 **返港后的 30 天内** 提出申请。
@@ -426,6 +434,6 @@ icon: id-card
 
 本文基于原新生群文件《5.1 如何网上预约香港身份证办理及预填申请表格》编写而成。
 
-最后更新于 2026 年 8 月 4 日。
+最后更新于 2026 年 12 月 18 日。
 
 本文在知识共享 署名—非商业性使用—禁止演绎 4.0 协议（[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans)）下提供。

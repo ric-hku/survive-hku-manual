@@ -309,7 +309,7 @@ BEng(CompSc)、BASc(FinTech) 由工程学院、计算机科学系（Department o
 * 6822 新闻媒体及人工智能学士 Bachelor of Journalism, Media and Artificial Intelligence, BJMAI
 
 {% hint style="info" %}
-注：跨学科学院，同时属于社会科学学院和文学院；由原社会科学学院的新闻及媒体研究中心（Journalism and Media Studies Centre）、新设立的电影纪录片与人工智能电影制作部（Division of Documentary and AI Filmmaking），及文学院提供的 “全球创意产业” 学士学位课程组成。其 “行政学院”（Administering Faculty）为社会科学学院。
+注：跨学科学院，同时属于社会科学学院和文学院；由原社会科学学院的新闻及传媒研究中心（Journalism and Media Studies Centre, JMSC）、新设立的纪录片与人工智慧电影制作部（Division of Documentary and AI Filmmaking），及文学院的 “全球创意产业” 学士课程（BA in Global Creative Industries Programme）组成。其 “行政学院”（Administering Faculty）为社会科学学院。
 {% endhint %}
 
 ### 治理与政策学院 School of Governance and Policy

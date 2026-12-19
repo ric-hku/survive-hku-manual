@@ -108,14 +108,14 @@ description: Major Offices & Faculties (Schools)
 {% embed url="https://summerinstitute.hku.hk/" %}
 
 * 官网：[https://summerinstitute.hku.hk/](https://summerinstitute.hku.hk/)
-* 地址：G/F, Fong Shu Chuen  &#x20;Amenities Centre
+* 地址：G/F, Fong Shu Chuen&#x20;  Amenities Centre
 * 电邮：
   * 本科生、研究生项目：[ugsummer@hku.hk](mailto:ugsummer@hku.hk)
   * 中学生项目：[hssummer@hku.hk](mailto:hssummer@hku.hk)
 
 #### 访客中心 Visitor Centre
 
-负责管理香港大学访客中心、香港大学合作社（HKU Campus Store）等，出售纪念品、文具等。
+负责管理香港大学访客中心（HKU Visitor Centre）、香港大学合作社（HKU Campus Store）等，出售纪念品、文具等。
 
 {% embed url="https://www.visitorcentre.hku.hk/" %}
 
@@ -150,7 +150,7 @@ description: Major Offices & Faculties (Schools)
 
 #### 考试事务处 Examinations Office
 
-教务处（Registry）下属的学务及考试部（Academic Support and Examinations Section, ASE）的部门之一，负责考试相关事宜（如考试安排、历年真题、考试规定、计算器使用等）和中央管理教室的分配等。
+负责考试相关事宜（如考试安排、历年真题、考试规定、计算器使用等）和中央管理教室的分配等。
 
 {% embed url="http://www.exam.hku.hk/" %}
 
@@ -303,7 +303,7 @@ CEDARS 下属多个部门，包括：
 
 负责大学的校园规划与开发、项目管理以及设施管理等。
 
-EO 下属多个部门。以下给出总部（Head Office）的联系方式：
+EO 下设多个部门。以下给出总部（Head Office）的联系方式：
 
 {% embed url="https://www.estates.hku.hk/" %}
 
@@ -471,15 +471,23 @@ EO 下属多个部门。以下给出总部（Head Office）的联系方式：
 * 电话：3917 5500
 * 电邮：[museum@hku.hk](mailto:museum@hku.hk)
 
-## 二、学院 Faculties & Schools
+## 三、学院 Faculties & Schools
 
 {% hint style="info" %}
-此处学院按字母顺序排序，跨学科学院（Interdisciplinary Schools）在后。
+此处学院按字母顺序排序；跨学科学院（Interdisciplinary Schools）列在学院（Faculties）后。
 {% endhint %}
 
 ### 建筑学院 Faculty of Architecture <a href="#jian-zhu-xue-yuan-faculty-of-architecture" id="jian-zhu-xue-yuan-faculty-of-architecture"></a>
 
-下属建筑学系、房地产及建设系、城市规划及设计系、建筑文物保护课程学部、园境建筑学部等部门。
+下设：
+
+* 建筑学系 Department of Architecture
+* 房地产及建设系 Department of Real Estate and Construction
+* 城市规划及设计系 Department of Urban Planning and Design
+* 建筑文物保护课程学部 Division of Architectural Conservation Programmes
+* 园境建筑学部 Division of Landscape Architecture
+
+等学术单位。
 
 {% embed url="https://www.arch.hku.hk/" %}
 
@@ -490,7 +498,20 @@ EO 下属多个部门。以下给出总部（Head Office）的联系方式：
 
 ### 文学院 Faculty of Arts <a href="#wen-xue-yuan-faculty-of-arts" id="wen-xue-yuan-faculty-of-arts"></a>
 
-下属中文学院、英文学院、人文学院、现代语言及文化学院等部门。
+下设：
+
+* 中文学院 School of Chinese
+* 英文学院 School of English
+* 人文学院 School of Humanities
+  * 艺术学系 Department of Art History
+  * 比较文学系 Department of Comparative Literature
+  * 历史系 Department of History
+  * 语言学系 Department of Linguistics
+  * 音乐系 Department of Music
+  * 哲学系 Department of Philosophy
+* 现代语言及文化学院 School of Modern Languages and Cultures
+
+等学术单位。
 
 {% embed url="https://arts.hku.hk/" %}
 
@@ -522,7 +543,14 @@ EO 下属多个部门。以下给出总部（Head Office）的联系方式：
 
 ### 教育学院 Faculty of Education
 
-下属沟通、学习与发展，语文研究与教育，数学、科学与科技，教育政策与社会等部门。
+下设：
+
+* 沟通、学习与发展 Human Communication, Learning, and Development (HCLD)
+* 语文研究与教育 Language and Literacy Education (LALE)
+* 数学、科学与科技 Mathematics, Science, and Technology (MST)
+* 教育政策与社会 Social Contexts and Policies of Education (SCAPE)
+
+等学术单位。
 
 {% embed url="https://web.edu.hku.hk/" %}
 
@@ -533,7 +561,17 @@ EO 下属多个部门。以下给出总部（Head Office）的联系方式：
 
 ### 工程学院 Faculty of Engineering <a href="#gong-cheng-xue-yuan-faculty-of-engineering" id="gong-cheng-xue-yuan-faculty-of-engineering"></a>
 
-下属土木工程系、计算机科学系、数据与系统工程系、电机与计算机工程系、工业及制造系统工程系、材料与能源系、机械工程系等部门。
+下设：
+
+* 土木工程系 Department of Civil Engineering
+* 计算机科学系 Department of Computer Science
+* 数据与系统工程系 Department of Data and Systems Engineering
+* 电机与计算机工程系 Department of Electrical and Computer Engineering
+* 工业及制造系统工程系 Department of Industrial and Manufacturing Systems Engineering
+* 材料与能源系 Department of Materials and Energy
+* 机械工程系 Department of Mechanical Engineering
+
+等学术单位。
 
 {% embed url="https://engg.hku.hk/" %}
 
@@ -549,7 +587,12 @@ EO 下属多个部门。以下给出总部（Head Office）的联系方式：
 
 ### 法律学院 Faculty of Law
 
-下属法律学系、法律专业学系等部门。
+下设：
+
+* 法律学系 Department of Law
+* 法律专业学系 Department of Professional Legal Education
+
+等学术单位。
 
 {% embed url="https://www.law.hku.hk/" %}
 
@@ -560,7 +603,15 @@ EO 下属多个部门。以下给出总部（Head Office）的联系方式：
 
 ### 李嘉诚医学院 Li Ka Shing Faculty of Medicine
 
-下属中医药学院、临床医学学院、护理学院、公共卫生学院、解剖学系、生物化学系、药理及药剂学系、生理学系等部门。
+下设：
+
+* 中医药学院 School of Chinese Medicine
+* 临床医学学院 School of Clinical Medicine
+* 护理学院 School of Nursing
+* 公共卫生学院 School of Public Health
+* 药理及药剂学系 Department of Pharmacology and Pharmacy
+
+等学术单位。
 
 {% embed url="https://www.med.hku.hk/" %}
 
@@ -571,7 +622,15 @@ EO 下属多个部门。以下给出总部（Head Office）的联系方式：
 
 ### 理学院 Faculty of Science
 
-下属生物科学学院、生态学及生物多样性、细胞及分子生物学、其他研究领域、化学系、地球与行星科学系、数学系、物理学系等部门。
+下设：
+
+* 生物科学学院 School of Biological Sciences
+* 化学系 Department of Chemistry
+* 地球与信息科学系 Department of Earth and Planetary Sciences
+* 数学系 Department of Mathematics
+* 物理学系 Department of Physics
+
+等学术单位。
 
 {% embed url="https://www.scifac.hku.hk/" %}
 
@@ -586,7 +645,15 @@ EO 下属多个部门。以下给出总部（Head Office）的联系方式：
 
 ### 社会科学学院 Faculty of Social Sciences
 
-下属地理系、政治与公共行政学系、心理学系、社会工作及社会行政学系、社会学系等部门。
+下设：
+
+* 地理系 Department of Geography
+* 政治与公共行政学系 Department of Politics and Public Administration
+* 心理学系 Department of Psychology
+* 社会工作及社会行政学系 Department of Social Work and Social Administration
+* 社会学系 Department of Sociology
+
+等学术单位。
 
 {% embed url="https://web.socsc.hku.hk/" %}
 
@@ -601,6 +668,8 @@ EO 下属多个部门。以下给出总部（Head Office）的联系方式：
 
 ### 生物医学工程学院 School of Biomedical Engineering
 
+管理 BEng(BME) 等本科生课程。
+
 {% embed url="https://sbme.hku.hk/" %}
 
 * 官网：[https://sbme.hku.hk/](https://sbme.hku.hk/)
@@ -610,7 +679,13 @@ EO 下属多个部门。以下给出总部（Head Office）的联系方式：
 
 ### 计算与数据科学学院 School of Computing and Data Science
 
-下属人工智能与数据科学系、计算机科学系、统计及精算学系等部门。
+下设：
+
+* 人工智能与数据科学系 Department of AI & Data Science
+* 计算机科学系 Department of Computer Science
+* 统计及精算学系 Department of Statistics and Actuarial Science
+
+等学术单位。
 
 {% embed url="https://www.cds.hku.hk/" %}
 
@@ -624,7 +699,7 @@ EO 下属多个部门。以下给出总部（Head Office）的联系方式：
 
 #### 人工智能与数据科学系 Department of AI & Data Science
 
-原属工程学院，管理 BEng(AI\&DataSc)、BASc(AppliedAI)。
+原属工程学院。管理 BEng(AI\&DataSc)、BASc(AppliedAI) 等本科生课程。
 
 {% embed url="https://www.ai.hku.hk/" %}
 
@@ -638,7 +713,7 @@ EO 下属多个部门。以下给出总部（Head Office）的联系方式：
 
 #### 计算机科学系 Department of Computer Science
 
-原属工程学院，管理 BEng(CompSc)、BASc(FinTech)。
+原属工程学院。管理 BEng(CompSc)、BASc(FinTech) 等本科生课程。
 
 {% embed url="https://www.cs.hku.hk/" %}
 
@@ -652,7 +727,7 @@ EO 下属多个部门。以下给出总部（Head Office）的联系方式：
 
 #### 统计及精算学系 Department of Statistics and Actuarial Science
 
-原属理学院，管理 BSc(ActuarSc)、BStat/SDS。
+原属理学院。管理 BSc(ActuarSc)、BStat/SDS 等本科生课程。
 
 {% embed url="https://saasweb.hku.hk/" %}
 
@@ -667,7 +742,13 @@ EO 下属多个部门。以下给出总部（Head Office）的联系方式：
 
 ### 未来媒体学院 School of Future Media
 
-下属新闻及传媒研究中心、纪录片与人工智慧电影制作部、“全球创意产业” 学士课程等部门。
+下设：
+
+* 新闻及传媒研究中心 Journalism and Media Studies Centre (JMSC)（原属社会科学学院）
+* 纪录片与人工智慧电影制作部 Documentary and AI Filmmaking Division（新设立）
+* “全球创意产业” 学士课程 BA in Global Creative Industries Programme（原属文学院）
+
+等学术单位。
 
 {% embed url="https://hkums.hku.hk/" %}
 
@@ -680,7 +761,20 @@ EO 下属多个部门。以下给出总部（Head Office）的联系方式：
   * 实习、校友咨询：[stephanie.chow@hku.hk](mailto:stephanie.chow@hku.hk)
   * 设备咨询：[jmsctech@gmail.com](mailto:jmsctech@gmail.com)
 
+### 治理与政策学院 School of Governance and Policy
+
+目前无本科课程。
+
+{% embed url="https://sgp.hku.hk/" %}
+
+* 官网：[https://sgp.hku.hk/](https://sgp.hku.hk/)
+* 地址：7/F, The Jockey Club Tower  , Centennial Campus
+* 电话：3917 7425
+* 电邮：[sgpinfo@hku.hk](mailto:sgpinfo@hku.hk)
+
 ### 创新学院 School of Innovation
+
+管理 BSc(I\&T) 等本科生课程。
 
 {% embed url="https://i-school.hku.hk/" %}
 
@@ -693,11 +787,12 @@ EO 下属多个部门。以下给出总部（Head Office）的联系方式：
 
 想要加入 [RIC](../ric-intro/) 来一同为内地本科生维权益，谋福利吗？快快关注我们的微信公众号 **港大 RIC 锐克** 吧！我们将在九月发布招新信息哦～
 
-本文参考了以下网页 / 推送：
+本文参考了以下网页：
 
 * [Contacts of Major Offices - HKU First Year Experience](https://firstyear.hku.hk/essential-advices-for-thriving/contacts-of-major-offices/#university-offices)
 * [Addresses and Phone Numbers of Key Offices - Full-time 2025-26 - HKU Undergraduate Handbook](https://handbook.hku.hk/ug/full-time-2025-26/contact-information/addresses-and-phone-numbers-of-key-offices.html)
+* [HKU Standard Terminology - Services for Staff - Communications and Public Affairs Office(CPAO) - HKU](https://cpao24.hku.hk/cpao/terminology)
 
-最后更新于 2026 年 10 月 24 日。
+最后更新于 2026 年 12 月 20 日。
 
 本文在知识共享 署名—非商业性使用—禁止演绎 4.0 协议（[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans)）下提供。

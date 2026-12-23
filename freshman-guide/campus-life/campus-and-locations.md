@@ -270,7 +270,7 @@ layout:
 * 香江冰室 Hong Kong Daily：庄月明文化中心 Chong Yuet Ming Cultural Centre 4/F
 * so330：庄月明文娱中心 Chong Yuet Ming Amenities Centre 2/F
 * Vending Hub：庄月明文娱中心 Chong Yuet Ming Amenities Centre G/F
-* 聚英台 JùYīngTái：方树泉文娱中心 Fong Shu Chuen Amenities Centre 2/F
+* 聚英台 JuYing Tai：方树泉文娱中心 Fong Shu Chuen Amenities Centre 2/F
 * 27 Kebab House：方树泉文娱中心 Fong Shu Chuen Amenities Centre 1/F
 * 赛百味 SUBWAY：邵逸夫平台 Run Run Shaw Podium
 * 美国三文治公司 Kiosk by The Sandwich Club：邵逸夫平台 Run Run Shaw Podium
@@ -290,8 +290,9 @@ layout:
 
 #### 2.3. 沙宣道校园
 
-* Grove：沙宣道三号医学院学术楼 Academic Building at No. 3 Sassoon Road 2/F
+* Grove：沙宣道三号 医学院学术楼 Academic Building at No. 3 Sassoon Road 2/F
 * Sandwich Club Kiosk：沙宣道六号 6 Sassoon Road G/F
+* Ebeneezer's Kebabs & Pizzeria Express：沙宣道五号 5 Sassoon Road 赛马会跨学科研究大楼 HKJCBIR G/F
 * 赛百味 SUBWAY：实验室楼 Laboratory Block LG/F 芬培花园 Fan Pui Garden
 * 星巴克咖啡 Coffee Kiosk by Starbucks Coffee：蒙民伟楼 William M.W. Mong Block G/F 大堂 Lobby
 * 康心食坊 Wholesome Hub：实验室楼 Laboratory Block G/F 升降机大堂 Lift Lobby
@@ -325,6 +326,6 @@ layout:
 
 本文基于原新生群文件《8.4 港大主要教学区中英文对照》编写而成。
 
-最后更新于 2026 年 9 月 22 日。
+最后更新于 2026 年 12 月 23 日。
 
 本文在知识共享 署名—非商业性使用—禁止演绎 4.0 协议（[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans)）下提供。

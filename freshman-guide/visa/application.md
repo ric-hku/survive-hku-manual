@@ -365,18 +365,18 @@ AO 接收签证后，系统会发送标题为 **HKU Student Visa - Visa Permit C
   * 这是 **“入境签证 / 进入许可通知书”**，也即电子签证本身。
   * 在办理港澳通行证上的逗留签注（D 签）时，需要打印这份文件，交给内地出入境部门。
   * 在入境香港时，可以将这份文件保存在手机等设备上，或者打印在 A4 纸上，与港澳通行证一起展示给入境处职员。
-* Letter(1) XXXX-0000000-00.pdf
-  * 这封信意在告知：签证申请已获批准，需要办理往来港澳通行证、逗留签注（D 签）。
-  * 这封信主要是告知必要信息，实际用处不大。
-* Letter(2) XXXX-0000000-00.pdf
-  * 这封信是 **“不反对通知书”（No Objection Letter，NOL）**。是同学以后**在港兼职、实习等的必要文件，用于证明在港工作的资格**。因此，建议保管好这份文件。
-  * 其名称来自于其中的 "Notwithstanding the above, the Director of Immigration has **no objection** to ..."（尽管有上述规定，入境事务处处长**不反对**……）
-
-获得电子签证后，就可以向**内地出入境管理部门**申请**往来港澳通行证和 /** **或逗留签注（D 签）**&#x4E86;。具体请看：[往来港澳通行证、逗留签注办理指南](exit-entry-permit.md)。
+* Letter(1) XXXX-0000000-00.pdf、Letter(2) XXXX-0000000-00.pdf
+  * 这两封信中，其中一封：
+    * 意在告知：签证申请已获批准，需要办理往来港澳通行证、逗留签注（D 签）。
+  * 另一封：
+    * 是 **“不反对通知书”（No Objection Letter，NOL）**。是同学以后**在港兼职、实习等的必要文件，用于证明在港工作的资格**。因此，建议保管好这份文件。
+    * 其名称对应其中的 "Notwithstanding the above, the Director of Immigration has **no objection** to ..."（尽管有上述规定，入境事务处处长**不反对**……）。
 
 {% hint style="success" %}
 **到这里，签证申请部分就结束了。**&#x795D;大家入学顺利！
 {% endhint %}
+
+获得电子签证后，就可以向**内地出入境管理部门**申请**往来港澳通行证和 /** **或逗留签注（D 签）**&#x4E86;。具体请看：[往来港澳通行证、逗留签注办理指南](exit-entry-permit.md)。
 
 同时，也可以开始预约办理香港身份证了。具体请见：[香港身份证办理指南](../hkid-application.md)。
 
@@ -401,6 +401,6 @@ AO 接收签证后，系统会发送标题为 **HKU Student Visa - Visa Permit C
 
 本文基于原新生群文件《2.3 Online Visa Application的正确打开方式》编写而成。
 
-最后更新于 2026 年 8 月 4 日。
+最后更新于 2026 年 12 月 23 日。
 
 本文在知识共享 署名—非商业性使用—禁止演绎 4.0 协议（[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans)）下提供。
